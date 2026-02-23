@@ -2,13 +2,13 @@
   <img src="https://github.com/Spirit1408/Spirit1408/blob/main/banner.jpg" alt="Oleh Shalashov" width="100%" />
   
   <h2>👋 Hi there, I'm Oleh Shalashov</h2>
-  <p><strong>Junior Front-End Developer</strong> из Бразилии 🇧🇷</p>
+  <p><strong>Junior Front-End Developer</strong> from Brazil 🇧🇷</p>
   
   <a href="https://www.linkedin.com/in/oleh-shalashov/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   
-  <h3>🚀 Текущие навыки</h3>
+  <h3>🚀 Current Tech Stack</h3>
   <p>
     <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat" />
     <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=flat" />
@@ -23,31 +23,31 @@
 
 ---
 
-### 🔥 Мои лучшие проекты (закреплённые)
+### 🔥 My Featured Projects (Pinned)
 
-| Проект                  | Стек                  | Что делает                              |
+| Project                 | Stack                 | What it does                            |
 |-------------------------|-----------------------|-----------------------------------------|
-| **Psychologists_Services** | React, Firebase     | Поиск психологов + избранное           |
-| **ReadJourney**         | React 19              | Трекер чтения с статистикой и мотивацией |
-| **CS-TravelTrucks**     | React + Vite          | Управление грузоперевозками            |
-| **E-Pharmacy**          | React                 | Фронтенд аптечного сервиса             |
-| **IT_traveller**        | Vue 3                 | Туристическое приложение               |
-| **STP-7968**            | HTML/CSS/JS           | Лендинг игры «Blaze of Battle»         |
+| **Psychologists_Services** | React, Firebase     | Psychologist search + favorites feature |
+| **ReadJourney**         | React 19              | Reading tracker with stats & motivation |
+| **CS-TravelTrucks**     | React + Vite          | Freight transportation management app  |
+| **E-Pharmacy--Frontend-** | React               | Pharmacy service frontend              |
+| **IT_traveller**        | Vue 3                 | Travel/tourism application             |
+| **STP-7968**            | HTML/CSS/JS           | Landing page for game “Blaze of Battle”|
 
 ---
 
-### 📚 Что я изучаю сейчас
+### 📚 What I'm currently learning
 - Next.js 15 + App Router
-- TypeScript (практика в Tic-Tac-Toe--React- и Blog_Next_Test)
+- TypeScript (practicing in Tic-Tac-Toe--React- and Blog_Next_Test)
 - Zustand / Redux Toolkit
 
 ---
 
-### 📬 Связаться со мной
+### 📬 Get in touch
 - LinkedIn: [linkedin.com/in/oleh-shalashov](https://www.linkedin.com/in/oleh-shalashov/)
-- Email: shalashov.oleh@gmai.com
+- Email: shalashov.oleh@gmail.com
 
 ---
 
-**Спасибо, что заглянул!** ✨  
-Если тебе нравится мой код — ставь ⭐ на проекты!
+**Thanks for stopping by!** ✨  
+If you like my code — feel free to star ⭐ my repositories!
