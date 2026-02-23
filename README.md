@@ -45,7 +45,7 @@
 
 ### 📬 Связаться со мной
 - LinkedIn: [linkedin.com/in/oleh-shalashov](https://www.linkedin.com/in/oleh-shalashov/)
-- Email: (добавь свой)
+- Email: shalashov.oleh@gmai.com
 
 ---
 
