@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/Spirit1408/Spirit1408/blob/main/banner.png" alt="Oleh Shalashov" width="100%" />
+  <img src="https://github.com/Spirit1408/Spirit1408/blob/main/banner.jpg" alt="Oleh Shalashov" width="100%" />
   
   <h2>👋 Hi there, I'm Oleh Shalashov</h2>
   <p><strong>Junior Front-End Developer</strong> из Бразилии 🇧🇷</p>
